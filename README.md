@@ -40,6 +40,7 @@ The engine operates on **Content-Based Filtering**.
     ```
 
 ## 🔗 Live Demo URL
+    https://shlassessment-recommendation-engine-xyznl68gzkstuvyeg45g67.streamlit.app/
 
 *Please ensure you insert your deployed Streamlit Cloud URL here.*
 
