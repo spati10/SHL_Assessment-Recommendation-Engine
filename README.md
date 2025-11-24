@@ -1,6 +1,6 @@
 # SHL Assessment Recommendation Engine
 
-## 🎯 Project Overview
+##  Project Overview
 This project is an end-to-end, content-based recommendation system designed to match a user's hiring requirement (e.g., job role, skill, or level) to the most relevant assessments within the SHL product catalog.
 
 The solution is implemented as a simple web application using **Streamlit** for a live, interactive demonstration.
@@ -14,7 +14,7 @@ The solution is implemented as a simple web application using **Streamlit** for 
 | **Data Source** | `shl_catalog_.csv` (Internal SHL Product Data) | Contains the features (Test Name, Description, Job Levels) used for vectorization. |
 | **Frontend/Deployment** | **Streamlit** | Provides a simple, interactive User Interface (UI) and allows for quick cloud deployment. |
 
-## 🧠 Recommendation Logic Explained
+##  Recommendation Logic Explained
 
 The engine operates on **Content-Based Filtering**.
 
@@ -23,7 +23,7 @@ The engine operates on **Content-Based Filtering**.
 3.  **Similarity Calculation:** When a user enters a query (e.g., "Python developer"), it is also converted into a TF-IDF vector. **Cosine Similarity** (a measure of the angle between two vectors) is used to find the assessments whose vectors are closest to the query vector.
 4.  **Output:** The top 5 closest matches are returned to the user.
 
-## 🚀 How to Run Locally
+##  How to Run Locally
 
 1.  **Clone the repository:**
     ```bash
@@ -40,11 +40,11 @@ The engine operates on **Content-Based Filtering**.
     ```
 
 ## 🔗 Live Demo URL
-    https://shlassessment-recommendation-engine-xyznl68gzkstuvyeg45g67.streamlit.app/
+   https://shlassessment-recommendation-engine-xyznl68gzkstuvyeg45g67.streamlit.app/
 
-*Please ensure you insert your deployed Streamlit Cloud URL here.*
 
-[YOUR STREAMLIT CLOUD URL HERE]
+
+
 
 ---
-*Created by [Your Name] for the SHL Research Intern Assessment.*
+*Created by Sourav Pati for the SHL Research Intern Assessment.*
